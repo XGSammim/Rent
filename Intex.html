@@ -1,0 +1,14 @@
+    function saveElec() {
+        const curr = document.getElementById('curr').value || 0;
+        const prev = document.getElementById('prev').value || 0;
+        const rate = document.getElementById('rate').value || 0;
+        const unit = document.getElementById('u-res').innerText;
+
+        document.getElementById('elec-val').value = document.getElementById('b-res').innerText;
+        
+        // এখানে রেট (R) যোগ করা হয়েছে
+        document.getElementById('ebill-info').innerText = `V=${curr} P=${prev} U=${unit} R=${rate}`;
+        
+        closeModal('modal-elec'); 
+        calc();
+    }
